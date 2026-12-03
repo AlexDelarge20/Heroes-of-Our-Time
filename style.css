@@ -1,0 +1,94 @@
+:root {
+    /* рут это переменные для цветов */
+    --dark: #191919;
+    --gray: #6B7280;
+    /* цвет строчек по середине */
+    --black: #15171A;
+    /* цвет кнопки */
+}
+*{
+    margin: 0;
+    padding: 0;
+    /* убирает все отступы */
+}
+
+body {
+    font-family: "DM Sans", sans-serif ;
+    /* шрифт всего на сайте */
+
+}
+.Вася {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.Пупкин{
+    max-width: 1069px;
+    margin-inline: auto;
+    /* верхняя строка сайта 1 это отступ, 2 это авто настройка симметрии */
+}
+.Чухно{
+    display: flex;
+    justify-content:space-between;
+    align-items: center ;
+}
+.Вадим{
+    display: flex;
+    /* list-style: none; */
+    gap: 67px;
+    /* размер текста по середине, жирность */
+
+}
+
+ul{
+    list-style: none;
+}
+
+.Герасимов {
+    /* font-family: "DM Sans", sans-serif ; */
+    font-weight: 700 ;
+    font-size: 15px ;
+    letter-spacing: -0.47px ;
+    /* 1 это размер кнопки, 2 размер шрифта, 3 размер между буквами*/
+    color: var(--gray);
+    transition: color 0.4s;
+    /* 1 цвет в котором был, 2 скок секунд будет анимация */
+}
+
+a {
+  color: inherit; 
+}
+
+.Герасимов.active {
+color: var(--dark);
+/* цвет активного текста */
+}
+
+.Герасимов:visited {
+    color: inherit;
+}
+
+.Герасимов:hover {
+    color: var(--dark);
+    /* на какой цвет будут менятся анимации */
+}
+
+
+a{
+text-decoration: none;
+}
+.header_button{
+    font-weight: 210;
+    /* размер кнопки гет стартед */
+    font-size: 14px;
+    /* размер шрифта */
+    letter-spacing:-0.53px;
+    /* размер между буквами */
+    color: white;
+    padding: 9px 17px;
+    /* отступ в кнопке справа и слева 9, сверху и снизу 17 */
+    background: var(--black);
+    /* var это выбор переменной boot, бекграунд это заливка сплошным цветом */
+    font-family: 'Inter', sans-serif;
+    /* шрифт кнопки гет стартед */
+    
+}
